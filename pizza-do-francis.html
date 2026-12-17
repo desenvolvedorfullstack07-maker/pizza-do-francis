@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza do Francis — Volta Redonda / Piraí-RJ</title>
+<meta name="description" content="Pizza artesanal em Volta Redonda e Piraí-RJ. Massa fresca, borda recheada e entrega em até 40 min. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vermelho:#E63946; --vermelho-escuro:#B91C2E; --queijo:#FFB703; --preto:#0A0A0A;
+  --branco:#FFFFFF; --verde:#2D6A4F; --whats:#25D366; --creme:#FFF8E7; --texto:#2B2118;
+  --sombra:0 18px 45px rgba(90,30,0,.16); --raio:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--creme);color:var(--texto);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Montserrat',sans-serif}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:0 auto}
+section{padding:84px 0}
+.titulo{font-size:clamp(2rem,5vw,3.2rem);font-weight:900;text-align:center;line-height:1.08}
+.subtitulo{text-align:center;color:#6B5B4A;margin:14px auto 42px;max-width:640px;font-size:1.05rem;line-height:1.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-family:'Montserrat',sans-serif;font-weight:800;font-size:1rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:center}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-vermelho{background:linear-gradient(135deg,var(--vermelho),var(--vermelho-escuro));color:#fff;box-shadow:0 14px 30px rgba(230,57,70,.38)}
+.btn-verde{background:var(--whats);color:#07351B;box-shadow:0 14px 30px rgba(37,211,102,.35)}
+.btn-claro{background:#fff;color:var(--preto);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.icon-svg{width:1.15em;height:1.15em;vertical-align:-.22em;flex:none}.promo-topo .icon-svg{color:var(--queijo)}.selo-hero .icon-svg{color:var(--vermelho-escuro)}.selos .icon-svg{color:var(--queijo)}.banner-promo h2 .icon-svg{width:.82em;height:.82em;color:var(--vermelho-escuro)}.whats-svg{width:36px;height:36px}
+/* TOPO */
+.promo-topo{background:var(--preto);color:var(--queijo);text-align:center;font-weight:700;font-size:.92rem;padding:10px 14px;position:fixed;inset:0 0 auto;z-index:60}
+header{position:fixed;top:40px;left:0;right:0;z-index:59;background:rgba(255,248,231,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,57,70,.14)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:clamp(1.15rem,3vw,1.55rem);font-weight:900;letter-spacing:.02em;color:var(--preto);white-space:nowrap}.logo-mark{width:38px;height:38px;flex:none;filter:drop-shadow(0 5px 10px rgba(185,28,46,.28))}footer .logo-mark{width:46px;height:46px}
+.logo span{color:var(--vermelho)}
+.menu{display:flex;gap:28px;font-weight:700}
+.menu a:hover{color:var(--vermelho)}
+.btn-topo{padding:13px 22px;animation:pulso 1.6s infinite}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(230,57,70,.45)}50%{box-shadow:0 0 0 12px rgba(230,57,70,0)}}
+/* HERO */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:190px 0 90px;color:#fff;overflow:hidden;background:#1A0D05}
+.hero-bg{position:absolute;inset:-6%;background:linear-gradient(100deg,rgba(10,10,10,.88) 18%,rgba(10,10,10,.48) 58%,rgba(10,10,10,.18)),url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1900&q=85') center/cover;animation:zoomLento 16s ease-in-out infinite alternate}
+@keyframes zoomLento{from{transform:scale(1)}to{transform:scale(1.12) rotate(.4deg)}}
+.hero .container{position:relative;z-index:2}
+.selo-hero{display:inline-block;background:rgba(255,183,3,.95);color:#3A2200;font-weight:800;padding:9px 16px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.7rem,7.5vw,5.6rem);line-height:.98;font-weight:900;max-width:820px;text-shadow:0 8px 35px rgba(0,0,0,.45)}
+.hero h1 em{color:var(--queijo);font-style:normal}
+.hero p{font-size:clamp(1.05rem,2.4vw,1.35rem);line-height:1.6;max-width:640px;margin:24px 0 34px;color:#FFF3D6}
+.hero-botoes{display:flex;gap:16px;flex-wrap:wrap}
+.selos{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.selos span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);padding:11px 16px;border-radius:999px;font-weight:700}
+.pizza-girando{position:absolute;right:-70px;bottom:-70px;width:270px;height:270px;z-index:1;opacity:.95;filter:drop-shadow(0 25px 35px rgba(0,0,0,.45));animation:girar 26s linear infinite}.pizza-girando svg{width:100%;height:100%}
+@keyframes girar{to{transform:rotate(360deg)}}
+.fumaca{position:absolute;z-index:1;width:26px;height:74px;border-left:5px solid rgba(255,255,255,.75);border-radius:50%;filter:blur(3px);opacity:0;animation:subir 4.5s ease-in infinite}
+.f1{right:18%;bottom:34%}.f2{right:26%;bottom:30%;animation-delay:1.4s}.f3{right:11%;bottom:28%;animation-delay:2.6s}
+@keyframes subir{0%{transform:translateY(30px) scale(.7);opacity:0}35%{opacity:.75}100%{transform:translateY(-130px) translateX(28px) scale(1.5);opacity:0}}
+/* PROMO */
+.promo{padding-top:70px}
+.banner-promo{position:relative;overflow:hidden;border-radius:32px;background:linear-gradient(120deg,var(--queijo),#FFD166 48%,var(--vermelho));color:#2B1200;padding:clamp(34px,6vw,62px);box-shadow:var(--sombra);display:grid;grid-template-columns:1.35fr .65fr;gap:30px;align-items:center}
+.banner-promo::after{content:'';position:absolute;right:-70px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.5),rgba(255,255,255,0) 62%),radial-gradient(circle,rgba(185,28,46,.28) 0 34%,transparent 35%);opacity:.55}
+.banner-promo h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:900;line-height:1}
+.banner-promo .combo{font-size:clamp(1.1rem,2.6vw,1.45rem);font-weight:700;margin:18px 0}
+.preco-de{text-decoration:line-through;font-weight:700;opacity:.75}
+.preco-por{font-family:'Montserrat',sans-serif;font-size:clamp(2.4rem,6vw,4rem);font-weight:900;color:var(--vermelho-escuro);line-height:1}
+.contador{background:rgba(10,10,10,.92);color:#fff;border-radius:22px;padding:24px;text-align:center;position:relative;z-index:2}
+.contador small{display:block;color:var(--queijo);font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.contador strong{font-family:'Montserrat',sans-serif;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:.04em}
+.banner-promo .btn{margin-top:26px;position:relative;z-index:2}
+/* CARDÁPIO */
+.filtros{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:38px}
+.filtro{border:2px solid #EAD9BC;background:#fff;color:var(--texto);padding:12px 22px;border-radius:999px;font-family:'Montserrat',sans-serif;font-weight:800;cursor:pointer;transition:.2s}
+.filtro:hover{transform:translateY(-2px);border-color:var(--queijo)}
+.filtro.ativo{background:var(--vermelho);border-color:var(--vermelho);color:#fff;box-shadow:0 12px 26px rgba(230,57,70,.3)}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 12px 34px rgba(90,30,0,.11);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);box-shadow:var(--sombra)}
+.card.oculto{display:none}
+.foto{height:205px;overflow:hidden;position:relative;background:linear-gradient(135deg,#FFD166,var(--vermelho))}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .foto img{transform:scale(1.09) rotate(.6deg)}
+.tag{position:absolute;top:14px;left:14px;background:var(--queijo);color:#3A2200;font-weight:800;font-size:.78rem;padding:7px 11px;border-radius:999px;z-index:2}
+.card-corpo{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.22rem;font-weight:800}
+.card p{color:#6B5B4A;line-height:1.55;flex:1}
+.card-rodape{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+.preco{font-family:'Montserrat',sans-serif;font-size:1.35rem;font-weight:900;color:var(--verde)}
+.btn-pedir{padding:12px 20px;background:var(--vermelho);color:#fff;box-shadow:0 10px 22px rgba(230,57,70,.3)}
+/* MONTE */
+.monte{background:var(--preto);color:#fff;position:relative;overflow:hidden}
+.monte::before{content:'';position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,183,3,.22),rgba(255,183,3,0) 68%)}
+.monte .subtitulo{color:#E9DCC8}
+.montador{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:30px;padding:clamp(26px,5vw,48px);backdrop-filter:blur(10px);position:relative;z-index:2}
+.grupo{margin-bottom:30px}
+.grupo h3{font-size:1.15rem;margin-bottom:15px;color:var(--queijo)}
+.opcoes{display:flex;gap:12px;flex-wrap:wrap}
+.opcao{background:#fff;color:var(--texto);border:3px solid transparent;padding:13px 19px;border-radius:999px;font-weight:800;cursor:pointer;transition:.2s}
+.opcao:hover{transform:translateY(-2px)}
+.opcao.selecionada{background:var(--queijo);border-color:#fff;box-shadow:0 12px 26px rgba(255,183,3,.3)}
+.resumo{background:rgba(255,183,3,.13);border:1px dashed rgba(255,183,3,.65);border-radius:18px;padding:18px 20px;line-height:1.6;margin:6px 0 26px}
+.resumo strong{color:var(--queijo)}
+/* DIFERENCIAIS E DEPOIMENTOS */
+.grade-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.diferencial{background:#fff;border-radius:var(--raio);padding:32px 24px;text-align:center;box-shadow:0 12px 34px rgba(90,30,0,.1)}
+.diferencial .icone{width:76px;height:76px;margin:0 auto 18px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#FFF1D6,#FFE3A3);color:var(--vermelho-escuro);box-shadow:inset 0 0 0 1px rgba(230,57,70,.14),0 12px 24px rgba(90,30,0,.12);animation:flutuar 3s ease-in-out infinite}.diferencial .icone .icon-svg{width:36px;height:36px}
+@keyframes flutuar{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.diferencial h3{margin-bottom:10px}
+.diferencial p{color:#6B5B4A;line-height:1.55}
+.depoimentos{background:linear-gradient(180deg,#FFF1D6,var(--creme))}
+.grade-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.depoimento{background:#fff;border-radius:var(--raio);padding:32px;box-shadow:0 12px 34px rgba(90,30,0,.1)}
+.estrelas{color:var(--queijo);font-size:1.25rem;letter-spacing:3px;margin-bottom:18px}
+.depoimento p{font-size:1.08rem;line-height:1.65;margin-bottom:22px}
+.pessoa{display:flex;align-items:center;gap:13px;font-weight:800}
+.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--vermelho),var(--queijo));color:#fff;font-family:'Montserrat',sans-serif}
+/* RODAPÉ */
+footer{background:var(--preto);color:#F7EAD2;padding:70px 0 110px;text-align:center}
+footer .logo{color:#fff;font-size:2rem}
+footer p{line-height:1.8;margin-top:14px;color:#D8C9B2}
+footer a{color:var(--queijo);font-weight:800}
+.credito{margin-top:34px;font-size:.9rem;opacity:.75}
+.whats-flutuante{position:fixed;right:20px;bottom:20px;z-index:70;width:68px;height:68px;border-radius:50%;background:var(--whats);display:grid;place-items:center;box-shadow:0 16px 38px rgba(0,0,0,.3);animation:pulsoVerde 1.7s infinite}
+@keyframes pulsoVerde{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
+.revelar{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.revelar.visivel{opacity:1;transform:none}
+@media(max-width:980px){.grade{grid-template-columns:repeat(2,1fr)}.grade-4{grid-template-columns:repeat(2,1fr)}.banner-promo{grid-template-columns:1fr}.menu{display:none}}
+@media(max-width:640px){
+  .promo-topo{font-size:.8rem}header{top:37px}.nav{padding:11px 0}.btn-topo{padding:11px 15px;font-size:.86rem}
+  .hero{padding-top:165px}.hero-botoes .btn{width:100%}.pizza-girando{width:170px;height:170px;right:-55px;bottom:-45px}
+  section{padding:64px 0}.grade,.grade-3{grid-template-columns:1fr}.grade-4{grid-template-columns:1fr 1fr;gap:14px}
+  .diferencial{padding:24px 15px}.foto{height:230px}.whats-flutuante{width:62px;height:62px;right:16px;bottom:16px}
+}
+@media(max-width:430px){.grade-4{grid-template-columns:1fr}.logo{font-size:1.02rem}.btn-topo{font-size:.78rem;padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.revelar{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="promo-topo"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.8 0-3-1.8-5.2-3.4-7C14.2 6.6 13 4.8 13 2c-3 2-5 4.6-5 7.5 0 1 .2 1.9.6 2.7C7.7 11.4 7 10.2 7 8.5 5.8 10 5 11.8 5 13.8 5 18.4 8.1 22 12 22z"/></svg> HOJE: Pizza Grande + Refri por R$ 59,90</div>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#inicio"><svg class="logo-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c0 6-3.5 11-8 16C7.5 15 4 10 4 4z" fill="#FFB703" stroke="#B91C2E"/><path d="M4 4c5.3 1.8 10.7 1.8 16 0" stroke="#B91C2E"/><circle cx="10" cy="9" r="1.7" fill="#E63946" stroke="none"/><circle cx="14.5" cy="11" r="1.4" fill="#E63946" stroke="none"/><circle cx="12" cy="15" r="1.2" fill="#2D6A4F" stroke="none"/></svg> PIZZA DO <span>FRANCIS</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#cardapio">Cardápio</a><a href="#promocoes">Promoções</a>
+      <a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-vermelho btn-topo" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20pedir%20uma%20pizza%20que%20vi%20no%20site">Pedir no WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <span class="fumaca f1"></span><span class="fumaca f2"></span><span class="fumaca f3"></span>
+  <div class="pizza-girando" aria-hidden="true"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#E8A33D"/><circle cx="100" cy="100" r="84" fill="#F6C453"/><circle cx="100" cy="100" r="78" fill="#FFD166"/><g fill="#C1272D"><circle cx="68" cy="62" r="15"/><circle cx="132" cy="58" r="15"/><circle cx="100" cy="102" r="16"/><circle cx="58" cy="126" r="14"/><circle cx="142" cy="128" r="14"/><circle cx="100" cy="156" r="12"/></g><g fill="#2D6A4F"><ellipse cx="92" cy="48" rx="10" ry="5" transform="rotate(-25 92 48)"/><ellipse cx="150" cy="94" rx="10" ry="5" transform="rotate(30 150 94)"/><ellipse cx="50" cy="94" rx="10" ry="5" transform="rotate(20 50 94)"/><ellipse cx="122" cy="140" rx="10" ry="5" transform="rotate(-30 122 140)"/></g><g stroke="#E8A33D" stroke-width="3"><path d="M100 22v156M22 100h156M45 45l110 110M155 45L45 155"/></g></svg></div>
+  <div class="container">
+    <span class="selo-hero"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.8 0-3-1.8-5.2-3.4-7C14.2 6.6 13 4.8 13 2c-3 2-5 4.6-5 7.5 0 1 .2 1.9.6 2.7C7.7 11.4 7 10.2 7 8.5 5.8 10 5 11.8 5 13.8 5 18.4 8.1 22 12 22z"/></svg> Forno quente &middot; Pedidos abertos</span>
+    <h1>A pizza que faz <em>Volta Redonda</em> pedir de novo</h1>
+    <p>Massa fresca, borda recheada, queijo de verdade. Entrega em até 40 min, quentinha na sua casa.</p>
+    <div class="hero-botoes">
+      <a class="btn btn-vermelho" href="#cardapio">Ver Cardápio <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-verde" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20pedir%20uma%20pizza%20agora">Pedir Agora no WhatsApp</a>
+    </div>
+    <div class="selos"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg> 4.9 &middot; 2.500 avaliações</span><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg> Entrega 40 min</span><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg> Pix e Cartão</span></div>
+  </div>
+</section>
+
+<section class="promo" id="promocoes">
+  <div class="container">
+    <div class="banner-promo revelar">
+      <div>
+        <h2>COMBO DA NOITE <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.8 0-3-1.8-5.2-3.4-7C14.2 6.6 13 4.8 13 2c-3 2-5 4.6-5 7.5 0 1 .2 1.9.6 2.7C7.7 11.4 7 10.2 7 8.5 5.8 10 5 11.8 5 13.8 5 18.4 8.1 22 12 22z"/></svg></h2>
+        <p class="combo">1 Pizza Grande + 1 Refri 2L + Borda Recheada Grátis</p>
+        <p class="preco-de">De R$ 89,90</p>
+        <p class="preco-por">por R$ 59,90</p>
+        <a class="btn btn-vermelho" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20o%20Combo%20da%20Noite%3A%201%20Pizza%20Grande%20%2B%201%20Refri%202L%20%2B%20Borda%20Recheada%20Gr%C3%A1tis%20por%20R%24%2059%2C90">Quero esse combo</a>
+      </div>
+      <div class="contador" aria-live="polite"><small>Termina em</small><strong id="contador">02:59:45</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="cardapio">
+  <div class="container">
+    <h2 class="titulo revelar">Escolha sua pizza</h2>
+    <p class="subtitulo revelar">Queijo puxando, recheio generoso e aquele cheiro que invade a casa. Toque em pedir e finalize no WhatsApp.</p>
+    <div class="filtros" role="group" aria-label="Filtrar cardápio">
+      <button class="filtro ativo" data-filtro="todas">Todas</button>
+      <button class="filtro" data-filtro="salgadas">Salgadas</button>
+      <button class="filtro" data-filtro="doces">Doces</button>
+      <button class="filtro" data-filtro="vegetarianas">Vegetarianas</button>
+    </div>
+    <div class="grade" id="grade-pizzas"></div>
+  </div>
+</section>
+
+<section class="monte" id="monte">
+  <div class="container">
+    <h2 class="titulo revelar">Monte sua pizza do seu jeito</h2>
+    <p class="subtitulo revelar">Escolha tamanho, borda e dois sabores. A gente recebe tudo prontinho no WhatsApp.</p>
+    <div class="montador revelar">
+      <div class="grupo"><h3>1. Escolha o tamanho</h3><div class="opcoes" data-grupo="tamanho">
+        <button class="opcao" data-valor="P">P</button><button class="opcao" data-valor="M">M</button>
+        <button class="opcao selecionada" data-valor="G">G</button><button class="opcao" data-valor="GG">GG</button>
+      </div></div>
+      <div class="grupo"><h3>2. Escolha a borda</h3><div class="opcoes" data-grupo="borda">
+        <button class="opcao selecionada" data-valor="Normal">Normal</button>
+        <button class="opcao" data-valor="Recheada Catupiry">Recheada Catupiry</button>
+        <button class="opcao" data-valor="Recheada Cheddar">Recheada Cheddar</button>
+      </div></div>
+      <div class="grupo"><h3>3. Escolha 2 sabores</h3><div class="opcoes" data-grupo="sabores" id="opcoes-sabores"></div></div>
+      <div class="resumo" id="resumo-monte"></div>
+      <button class="btn btn-verde" id="btn-monte" type="button">Montar minha pizza no WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="titulo revelar">Por que todo mundo pede de novo?</h2>
+    <p class="subtitulo revelar">Ingrediente bom, forno no ponto e entrega rápida em Volta Redonda e Piraí.</p>
+    <div class="grade-4">
+      <article class="diferencial revelar"><div class="icone"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V8"/><path d="M12 8C12 5 10 3 7 2c0 3 2 5 5 6zm0 0c0-3 2-5 5-6 0 3-2 5-5 6zM12 14c0-3-2-5-5-6 0 3 2 5 5 6zm0 0c0-3 2-5 5-6 0 3-2 5-5 6z"/></svg></div><h3>Massa Fresca Todo Dia</h3><p>Massa preparada diariamente, leve por dentro e crocante na borda.</p></article>
+      <article class="diferencial revelar"><div class="icone"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L21 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="9" cy="15" r="1.6"/><circle cx="16" cy="13" r="1.2"/><circle cx="13" cy="17.5" r=".9"/></svg></div><h3>Queijo de Verdade</h3><p>Queijo generoso, derretendo e puxando em cada fatia.</p></article>
+      <article class="diferencial revelar"><div class="icone"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.8 0-3-1.8-5.2-3.4-7C14.2 6.6 13 4.8 13 2c-3 2-5 4.6-5 7.5 0 1 .2 1.9.6 2.7C7.7 11.4 7 10.2 7 8.5 5.8 10 5 11.8 5 13.8 5 18.4 8.1 22 12 22z"/></svg></div><h3>Forno a Lenha</h3><p>Assada em alta temperatura para aquele sabor defumado especial.</p></article>
+      <article class="diferencial revelar"><div class="icone"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17L9 9h4l2.5 8M9 9L7.5 5H5M13 9l-1.5-4H14l2 5"/></svg></div><h3>Entrega Quentinha</h3><p>Entrega em até 40 min ou retirada no local, do jeito que preferir.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <h2 class="titulo revelar">Quem provou, aprovou</h2>
+    <p class="subtitulo revelar">Clientes de Volta Redonda e Piraí que já viraram fregueses.</p>
+    <div class="grade-3">
+      <article class="depoimento revelar"><div class="estrelas">★★★★★</div><p>“Melhor pizza de Volta Redonda, chegou em 25 min e quentinha!”</p><div class="pessoa"><span class="avatar">M</span>Mariana S.</div></article>
+      <article class="depoimento revelar"><div class="estrelas">★★★★★</div><p>“A de frango com catupiry é viciante, peço toda sexta.”</p><div class="pessoa"><span class="avatar">C</span>Carlos E.</div></article>
+      <article class="depoimento revelar"><div class="estrelas">★★★★★</div><p>“Pedi o combo e veio borda grátis, atendimento top!”</p><div class="pessoa"><span class="avatar">J</span>Juliana P.</div></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="container">
+    <div class="logo"><svg class="logo-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c0 6-3.5 11-8 16C7.5 15 4 10 4 4z" fill="#FFB703" stroke="#B91C2E"/><path d="M4 4c5.3 1.8 10.7 1.8 16 0" stroke="#B91C2E"/><circle cx="10" cy="9" r="1.7" fill="#E63946" stroke="none"/><circle cx="14.5" cy="11" r="1.4" fill="#E63946" stroke="none"/><circle cx="12" cy="15" r="1.2" fill="#2D6A4F" stroke="none"/></svg> PIZZA DO <span>FRANCIS</span></div>
+    <p>Volta Redonda / Piraí - RJ<br>Ter a Dom - 18h às 23h<br>Entrega em até 40 min / Retirada</p>
+    <p>WhatsApp: <a target="_blank" rel="noopener" href="https://wa.me/5524999241413">(24) 99924-1413</a><br>
+    Instagram: <a target="_blank" rel="noopener" href="https://www.instagram.com/gomes.francisdasilva/">@gomes.francisdasilva</a></p>
+    <p class="credito">Pizza do Francis • Francis da Silva</p>
+  </div>
+</footer>
+
+<a class="whats-flutuante" target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20pedir%20uma%20pizza%20que%20vi%20no%20site"><svg class="whats-svg" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 1.9 6.5L4 29l7.8-2A11.9 11.9 0 0 0 16 26.8c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4 1 1.1-3.9-.3-.4a9.7 9.7 0 1 1 9 5zm5.4-7.3c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a7.9 7.9 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+const WHATSAPP = '5524999241413';
+const pizzas = [
+  {nome:'Calabresa Especial', preco:'R$ 49,90', descricao:'Calabresa, cebola, queijo, orégano', categoria:'salgadas', tag:'Mais pedida', foto:'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Frango com Catupiry', preco:'R$ 54,90', descricao:'Frango desfiado, catupiry original, milho', categoria:'salgadas', tag:'Cremosa', foto:'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Quatro Queijos', preco:'R$ 59,90', descricao:'Mussarela, gorgonzola, parmesão, catupiry', categoria:'vegetarianas', tag:'Queijo puxando', foto:'https://images.unsplash.com/photo-1548365328-8c6db3220e4c?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Portuguesa', preco:'R$ 52,90', descricao:'Presunto, ovo, ervilha, cebola', categoria:'salgadas', tag:'Clássica', foto:'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Marguerita', preco:'R$ 47,90', descricao:'Tomate, manjericão, mussarela', categoria:'vegetarianas', tag:'Vegetariana', foto:'https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Bacon com Cheddar', preco:'R$ 57,90', descricao:'Bacon crocante, cheddar cremoso', categoria:'salgadas', tag:'Explosão de sabor', foto:'https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Chocolate com Morango', preco:'R$ 44,90', descricao:'Chocolate, morango, leite ninho', categoria:'doces', tag:'Sobremesa', foto:'https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?auto=format&fit=crop&w=900&q=80'},
+  {nome:'Banana com Canela', preco:'R$ 39,90', descricao:'Banana, canela, leite condensado', categoria:'doces', tag:'Doce da casa', foto:'https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=900&q=80'}
+];
+
+const grade = document.getElementById('grade-pizzas');
+grade.innerHTML = pizzas.map(p => {
+  const mensagem = encodeURIComponent(`Oi, quero pedir a Pizza ${p.nome} de ${p.preco} que vi no site`);
+  return `<article class="card revelar" data-categoria="${p.categoria}">
+    <div class="foto"><span class="tag">${p.tag}</span><img src="${p.foto}" alt="Pizza ${p.nome}" loading="lazy"></div>
+    <div class="card-corpo"><h3>${p.nome}</h3><p>${p.descricao}</p>
+    <div class="card-rodape"><span class="preco">${p.preco}</span>
+    <a class="btn btn-pedir" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${mensagem}">Pedir</a></div></div>
+  </article>`;
+}).join('');
+
+/* Filtros do cardápio */
+document.querySelectorAll('.filtro').forEach(botao => {
+  botao.addEventListener('click', () => {
+    document.querySelectorAll('.filtro').forEach(b => b.classList.remove('ativo'));
+    botao.classList.add('ativo');
+    const filtro = botao.dataset.filtro;
+    document.querySelectorAll('#grade-pizzas .card').forEach(card => {
+      card.classList.toggle('oculto', filtro !== 'todas' && card.dataset.categoria !== filtro);
+    });
+  });
+});
+
+/* Contador regressivo da promoção (reinicia ao zerar) */
+let restante = (2 * 3600) + (59 * 60) + 45;
+const contador = document.getElementById('contador');
+function atualizarContador(){
+  const h = String(Math.floor(restante / 3600)).padStart(2,'0');
+  const m = String(Math.floor((restante % 3600) / 60)).padStart(2,'0');
+  const s = String(restante % 60).padStart(2,'0');
+  contador.textContent = `${h}:${m}:${s}`;
+  restante = restante > 0 ? restante - 1 : (2 * 3600) + (59 * 60) + 45;
+}
+atualizarContador();
+setInterval(atualizarContador, 1000);
+
+/* Monte sua pizza */
+const escolha = {tamanho:'G', borda:'Normal', sabores:['Calabresa Especial','Frango com Catupiry']};
+const opcoesSabores = document.getElementById('opcoes-sabores');
+opcoesSabores.innerHTML = pizzas.map(p =>
+  `<button type="button" class="opcao${escolha.sabores.includes(p.nome) ? ' selecionada' : ''}" data-valor="${p.nome}">${p.nome}</button>`
+).join('');
+
+function atualizarResumo(){
+  document.getElementById('resumo-monte').innerHTML =
+    `Sua pizza: <strong>tamanho ${escolha.tamanho}</strong>, borda <strong>${escolha.borda}</strong>, sabores <strong>${escolha.sabores.join(' + ') || 'escolha 2 sabores'}</strong>.`;
+}
+document.querySelectorAll('[data-grupo="tamanho"] .opcao, [data-grupo="borda"] .opcao').forEach(botao => {
+  botao.addEventListener('click', () => {
+    const grupo = botao.parentElement.dataset.grupo;
+    botao.parentElement.querySelectorAll('.opcao').forEach(b => b.classList.remove('selecionada'));
+    botao.classList.add('selecionada');
+    escolha[grupo] = botao.dataset.valor;
+    atualizarResumo();
+  });
+});
+opcoesSabores.querySelectorAll('.opcao').forEach(botao => {
+  botao.addEventListener('click', () => {
+    const sabor = botao.dataset.valor;
+    if (escolha.sabores.includes(sabor)) {
+      escolha.sabores = escolha.sabores.filter(s => s !== sabor);
+      botao.classList.remove('selecionada');
+    } else {
+      if (escolha.sabores.length >= 2) {
+        const removido = escolha.sabores.shift();
+        opcoesSabores.querySelector(`[data-valor="${removido}"]`)?.classList.remove('selecionada');
+      }
+      escolha.sabores.push(sabor);
+      botao.classList.add('selecionada');
+    }
+    atualizarResumo();
+  });
+});
+atualizarResumo();
+
+document.getElementById('btn-monte').addEventListener('click', () => {
+  if (escolha.sabores.length !== 2) {
+    alert('Escolha 2 sabores para montar sua pizza.');
+    return;
+  }
+  const mensagem = encodeURIComponent(
+    `Oi, quero montar minha pizza: tamanho ${escolha.tamanho}, borda ${escolha.borda}, sabores ${escolha.sabores[0]} + ${escolha.sabores[1]}. Vi no site!`
+  );
+  window.open(`https://wa.me/${WHATSAPP}?text=${mensagem}`, '_blank', 'noopener');
+});
+
+/* Animação suave ao rolar */
+const observador = new IntersectionObserver(entradas => {
+  entradas.forEach(e => { if (e.isIntersecting) e.target.classList.add('visivel'); });
+}, {threshold:.12});
+document.querySelectorAll('.revelar').forEach(el => observador.observe(el));
+</script>
+</body>
+</html>
